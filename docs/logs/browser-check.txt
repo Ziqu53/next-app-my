@@ -1,0 +1,15 @@
+﻿=== Next.js: проверка в реальном Chrome (production, http://127.0.0.1:3105) ===
+OK /server-demo → 200 · Server Component
+OK server-demo: время в HTML; console.log в браузере отсутствует
+OK /client-demo → 200 · Client Component
+OK client-demo: счётчик 0→2; console.log виден в консоли браузера
+OK greet(): Привет, Студент! Время на сервере: 2026-12-16T11:47:38.883Z ; POST с заголовком Next-Action: 1
+OK /about → 200 · О нас · «Мы изучаем Next.js.»
+OK /blog/nextjs-vvedenie → 200 · Статья: nextjs-vvedenie · SSG · HTML на этапе сборки
+OK /blog/react-osnovy → 200 · Статья: react-osnovy · SSG · HTML на этапе сборки
+OK /blog/lyuboy-slug → 200 · Статья: lyuboy-slug · Dynamic · по запросу
+OK /products/1 → 200 · Ноутбук · «Цена: 75000 ₽» · кнопка «В корзину» → «Добавлено!» disabled
+OK /products/2 → 200 · Мышь · «Цена: 1500 ₽»
+OK /products/999 → 200 · Товар не найден
+OK браузерных ошибок нет
+ALL_BROWSER_TESTS_PASSED

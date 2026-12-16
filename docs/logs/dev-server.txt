@@ -1,0 +1,11 @@
+﻿> my-next-app@0.1.0 dev
+> next dev -p 3106
+
+▲ Next.js 16.5.2 (Turbopack)
+- Local:         http://localhost:3106
+✓ Ready in 1273ms
+✓ Running next.config.ts took 111ms
+
+○ Compiling /server-demo ...
+Это сообщение появится в терминале, а не в браузере
+ GET /server-demo 200 in 1580ms

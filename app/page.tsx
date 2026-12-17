@@ -38,9 +38,9 @@ const demos = [
 export default function HomePage() {
   return (
     <>
-      <section className="hero hero-about">
+      <section data-view="home" className="hero hero-home">
         <span className="eyebrow">App Router · Next.js 16 · TypeScript</span>
-        <h1>Server и Client Components</h1>
+        <h1>Server и Client<br /> Components</h1>
         <p className="hero-lead">
           Практическая работа о структуре Next.js: директивы{" "}
           <code>&apos;use client&apos;</code> и <code>&apos;use server&apos;</code>,

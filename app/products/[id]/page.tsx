@@ -19,11 +19,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const { id } = await params;
   const product = await getProduct(id);
   if (!product) {
-    return (<section className="hero hero-about"><span className="eyebrow">Динамический маршрут · /products/[id]</span><h1>Товар не найден</h1><p className="hero-lead">В имитации базы данных нет товара с id = {id}. Попробуйте <Link href="/products/1">/products/1</Link> или <Link href="/products/2">/products/2</Link>.</p></section>);
+    return (<section data-view="product" className="hero hero-about"><span className="eyebrow">Динамический маршрут · /products/[id]</span><h1>Товар не найден</h1><p className="hero-lead">В имитации базы данных нет товара с id = {id}. Попробуйте <Link href="/products/1">/products/1</Link> или <Link href="/products/2">/products/2</Link>.</p></section>);
   }
   return (
     <>
-      <section className="hero hero-article">
+      <section data-view="product" data-product={id} className="hero hero-article">
         <span className="eyebrow">Server Component → Client Component · /products/[id]</span>
         <h1>{product.name}</h1><p className="hero-lead">Цена: {product.price} ₽</p>
         <div className="hero-actions"><AddToCartButton /></div>

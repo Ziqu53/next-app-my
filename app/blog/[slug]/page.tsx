@@ -20,7 +20,7 @@ export default async function BlogPost({ params }: BlogPostProps) {
   const isPrebuilt = Boolean(post);
   return (
     <>
-      <section className="hero hero-article">
+      <section data-view="blog" className="hero hero-article">
         <span className="eyebrow">Динамический маршрут · app/blog/[slug]/page.tsx</span>
         <h1>Статья: {slug}</h1>
         <p className="hero-lead">{post?.excerpt ?? "Этот slug не входит в generateStaticParams, поэтому страница создана динамически по запросу."}</p>

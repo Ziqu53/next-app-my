@@ -7,7 +7,7 @@ Next.js 16.5.2 · React 19.3.1 · TypeScript · App Router.
 ## Запуск
 
 ```bash
-npm install
+npm ci --legacy-peer-deps
 npm run dev
 ```
 
@@ -42,3 +42,12 @@ npm start -- -p 3105
 ```
 
 Результаты и скриншоты: [`docs/REPORT.md`](docs/REPORT.md), [`docs/REPORT.pdf`](docs/REPORT.pdf), `docs/logs/`, `docs/screenshots/`.
+
+
+## Оформление
+
+На компьютере разделы открываются через боковую панель, на узких экранах меню расположено сверху. Общая навигация находится в `app/layout.tsx`, стили — в `app/globals.css`, иллюстрации — в `app/art/`.
+
+В `docs/screenshots/` сохранены снимки обновлённых страниц. Записи в `docs/logs/` и примеры времени в отчёте относятся к исходному запуску проекта. При новом вызове `greet` сервер возвращает текущее время.
+
+Исходный проект — [oen23/next-app-my](https://github.com/oen23/next-app-my), коммит `824dc7e`.

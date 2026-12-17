@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <section className="hero hero-about">
+      <section data-view="about" className="hero hero-about">
         <span className="eyebrow">Статический маршрут · app/about/page.tsx</span>
         <h1>О нас</h1>
         <p className="hero-lead">Мы изучаем Next.js.</p>

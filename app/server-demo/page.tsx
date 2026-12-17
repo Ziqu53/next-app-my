@@ -11,7 +11,7 @@ export default async function ServerDemo() {
 
   return (
     <>
-      <section className="hero hero-about">
+      <section data-view="server" className="hero hero-about">
         <span className="eyebrow">Server Component · по умолчанию</span>
         <h1>Server Component</h1>
         <p className="hero-lead">Время на сервере: {time}</p>

@@ -9,7 +9,7 @@ export default function ClientDemo() {
 
   return (
     <>
-      <section className="hero hero-blog">
+      <section data-view="client" className="hero hero-blog">
         <span className="eyebrow">Client Component · &apos;use client&apos;</span>
         <h1>Client Component</h1>
         <p className="hero-lead">

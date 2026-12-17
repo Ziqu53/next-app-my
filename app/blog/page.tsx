@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <>
-      <section className="hero hero-blog">
+      <section data-view="blog" className="hero hero-blog">
         <span className="eyebrow">Блог · динамические маршруты</span>
         <h1>Заметки о Next.js</h1>
         <p className="hero-lead">
